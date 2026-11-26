@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+
+            <a href="#home" class="logo">My Portfolio</a>
+
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-buttons">
+                <button id="theme-toggle">Light Mode</button>
+                <button id="menu-toggle">☰</button>
+            </div>
+
+        </div>
+    </header>
+
+    <section id="home">
+        <div class="container hero-content">
+
+            <img src="profile.jpg" alt="My Profile" class="profile-image">
+
+            <h1>Hello, I'm Mina Philip</h1>
+            <h2>Computer Science Student</h2>
+
+            <p>
+                I am passionate about programming,
+                web development, and graphic design.
+            </p>
+
+            <button id="hello-button">Say Hello</button>
+
+            <h3 id="welcome-message"></h3>
+
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+
+            <h2 class="section-title">About Me</h2>
+
+            <p>
+                I am a Computer and Data Science student interested
+                in software development and technology.
+                I enjoy learning new programming languages,
+                building applications, and creating digital designs.
+            </p>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-container">
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Python</span>
+                <span class="skill">Java</span>
+                <span class="skill">Flutter</span>
+                <span class="skill">Graphic Design</span>
+            </div>
+
+            <form id="skill-form">
+                <input
+                    type="text"
+                    id="skill-input"
+                    placeholder="Enter a new skill"
+                >
+
+                <button type="submit">Add Skill</button>
+            </form>
+
+            <ul id="extra-skills"></ul>
+
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects-container">
+
+                <div class="project-card">
+                    <h3>EasyPay</h3>
+                    <p>
+                        A digital wallet application developed
+                        using Java with money transfer and
+                        transaction history features.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Coptic Readings App</h3>
+                    <p>
+                        A Flutter application for reading
+                        Coptic Orthodox church readings.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>AI Image Generator</h3>
+                    <p>
+                        An AI-powered application for generating
+                        Coptic-inspired images.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+
+            <h2 class="section-title">Contact Me</h2>
+
+            <form id="contact-form">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+                <p id="form-message"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+
+    <footer>
+        <p>© 2026 Mina Philip. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
