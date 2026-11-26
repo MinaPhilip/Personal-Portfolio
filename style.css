@@ -1,8 +1,3 @@
-
-/* =========================
-   1. CSS Variables
-========================= */
-
 :root {
     --bg-color: #101426;
     --card-color: #1b2340;
@@ -21,9 +16,7 @@ body.light-mode {
     --border-color: #dce1eb;
 }
 
-/* =========================
-   2. General Styling
-========================= */
+
 
 * {
     margin: 0;
