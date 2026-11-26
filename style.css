@@ -59,9 +59,7 @@ section {
     color: var(--primary-color);
 }
 
-/* =========================
-   3. Header & Navigation
-========================= */
+
 
 header {
     background: var(--card-color);
@@ -98,7 +96,6 @@ nav a:hover {
     color: var(--primary-color);
 }
 
-/* Header Buttons */
 
 .header-buttons {
     display: flex;
@@ -121,9 +118,7 @@ nav a:hover {
     font-size: 16px;
 }
 
-/* =========================
-   4. Home Section
-========================= */
+
 
 #home {
     min-height: 85vh;
@@ -180,9 +175,7 @@ nav a:hover {
     color: var(--primary-color);
 }
 
-/* =========================
-   5. About Section
-========================= */
+
 
 #about {
     text-align: center;
@@ -194,10 +187,6 @@ nav a:hover {
     color: var(--secondary-color);
     font-size: 18px;
 }
-
-/* =========================
-   6. Skills Section
-========================= */
 
 .skills-container {
     display: flex;
@@ -214,7 +203,6 @@ nav a:hover {
     border: 1px solid var(--border-color);
 }
 
-/* Add New Skills */
 
 #skill-form {
     display: flex;
@@ -266,9 +254,7 @@ nav a:hover {
     cursor: pointer;
 }
 
-/* =========================
-   7. Projects Section
-========================= */
+
 
 .projects-container {
     display: grid;
@@ -298,9 +284,7 @@ nav a:hover {
     color: var(--secondary-color);
 }
 
-/* =========================
-   8. Contact Section
-========================= */
+
 
 #contact-form {
     max-width: 600px;
@@ -343,23 +327,7 @@ nav a:hover {
     color: var(--primary-color);
 }
 
-/* =========================
-   9. Browser Information
-========================= */
 
-#browser-info {
-    text-align: center;
-    background: var(--card-color);
-    padding: 30px;
-}
-
-#browser-info p {
-    margin: 8px 0;
-    color: var(--secondary-color);
-    overflow-wrap: anywhere;
-}
-
-/* Back To Top */
 
 #back-to-top {
     display: block;
@@ -372,9 +340,7 @@ nav a:hover {
     cursor: pointer;
 }
 
-/* =========================
-   10. Footer
-========================= */
+
 
 footer {
     text-align: center;
@@ -384,9 +350,7 @@ footer {
     color: var(--secondary-color);
 }
 
-/* =========================
-   11. Responsive Design
-========================= */
+
 
 @media (max-width: 768px) {
 
