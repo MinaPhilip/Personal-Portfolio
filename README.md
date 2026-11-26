@@ -7,17 +7,13 @@ A modern, responsive, and interactive personal portfolio website built using **H
 ## 📸 Screenshots
 
 ### 1. Hero Section & Navigation
-![Hero Section](/PersonalـPortfolio/e73586f2-c99e-42a0-ad71-4343a7b3a113.png)
-*(Replace with the actual path to your first screenshot)*
+![Hero Section](screenshots/herosection.png)
 
 ### 2. About Me & Interactive Skills Section
-![About and Skills](/PersonalـPortfolio/573b6fd4-a0c0-4dcb-b1f4-1a60e70f1aac.png)
-*(Replace with the actual path to your second screenshot)*
+![About and Skills](screenshots/about-skills.png)
 
 ### 3. Projects Showcase & Contact Form
-![Projects and Contact](/PersonalـPortfolio/0be180ab-0305-4531-93ff-0085ed1723b0.jpeg)
-*(Replace with the actual path to your third screenshot)*
-
+![Projects and Contact](screenshots/projects-contact.png)
 ---
 
 ## ✨ Key Features
