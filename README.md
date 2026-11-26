@@ -7,7 +7,7 @@ A modern, responsive, and interactive personal portfolio website built using **H
 ## 📸 Screenshots
 
 ### 1. Hero Section & Navigation
-![Hero Section](screenshots/herosection.png)
+![Hero Section](screenshots/hero-section.png)
 
 ### 2. About Me & Interactive Skills Section
 ![About and Skills](screenshots/about-skills.png)
